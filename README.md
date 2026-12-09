@@ -16,6 +16,14 @@ npm run dev
 
 The theme reads published content from `CMS_BASE_URL`. Start Kujo CMS on `http://127.0.0.1:4200`, or point the variable at another instance. Use an ignored `.env` or `.dev.vars` in development. Configure `CMS_BASE_URL` and `SITE_URL` as runtime variables for the deployed theme.
 
+To preview the built Worker locally, use the locked Wrangler runtime after
+building:
+
+```bash
+npm run build
+npm start -- --port 3000 --var CMS_BASE_URL:http://127.0.0.1:4200 --var SITE_URL:http://127.0.0.1:3000
+```
+
 ## Make it yours
 
 Fork this repository, change the presentation components under `app/`, and update the identity and distribution fields in `kujo-theme.json`. Public theme code uses only CMS delivery routes and never needs an administration token.

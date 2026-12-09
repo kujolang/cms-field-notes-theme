@@ -10,7 +10,7 @@
   "scripts": {
     "dev": "vinext dev --host 127.0.0.1 --port 3000",
     "build": "vinext build",
-    "start": "vinext start",
+    "start": "wrangler dev --local --config dist/server/wrangler.json --ip 127.0.0.1",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "package": "node scripts/package-theme.mjs",
     "test": "npm run test:dependency-security && node --disable-warning=ExperimentalWarning --test tests/delivery.test.mjs && npm run lint && npm run typecheck && npm run build && npm audit --audit-level=low",
