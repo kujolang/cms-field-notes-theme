@@ -2,7 +2,7 @@
   "schema": "kujo.theme/v1",
   "key": "field_notes",
   "name": "Field Notes",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "A responsive editorial publication theme for Kujo CMS.",
   "license": "MIT",
   "author": { "name": "Kujo", "url": "https://kujo.dev" },
@@ -28,7 +28,7 @@
   "distribution": {
     "homepage": "https://github.com/kujolang/cms-field-notes-theme",
     "repository": "https://github.com/kujolang/cms-field-notes-theme",
-    "package_url": "https://github.com/kujolang/cms-field-notes-theme/releases/latest/download/cms-field-notes-theme.zip",
+    "package_url": "https://github.com/kujolang/cms-field-notes-theme/releases/download/v1.0.4/cms-field-notes-theme-1.0.4.zip",
     "integrity": ""
   }
 }

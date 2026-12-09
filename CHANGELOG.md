@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.4 - 2026-12-09
+
+- Package the patched React server components, Vinext and Cloudflare toolchain with a clean lockfile.
+- Bound CMS delivery reads and return a real 404 when a published entry is absent.
+- Keep Worker credentials in runtime bindings and make theme ZIP builds reproducible.
+- Point distribution metadata to a version-specific release artifact with a detached digest.
+
 ## 1.0.3 - 2026-10-22
 
 - Update the React, Vinext, Vite and Cloudflare toolchain to patched versions.

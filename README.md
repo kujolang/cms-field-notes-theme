@@ -1,6 +1,6 @@
 # Field Notes for Kujo CMS
 
-[![Version](https://img.shields.io/badge/version-1.0.3-black)](https://github.com/kujolang/cms-field-notes-theme)
+[![Version](https://img.shields.io/badge/version-1.0.4-black)](https://github.com/kujolang/cms-field-notes-theme)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![built for Kujo](https://img.shields.io/badge/built%20for-Kujo-white.svg)](https://github.com/kujolang/kujo)
 
@@ -26,6 +26,10 @@ Fork this repository, change the presentation components under `app/`, and updat
 npm run package
 CMS_API_TOKEN=... bash /path/to/cms/scripts/cms-extensions.sh theme:install-zip dist/cms-field-notes-theme.zip active
 ```
+
+For a versioned release artifact, copy that ZIP to `cms-field-notes-theme-1.0.4.zip`
+and publish its detached SHA-256 alongside it. Record and check that digest before
+installing an artifact obtained from the release catalog.
 
 The package command produces a reproducible ZIP from the theme source and lockfile. Administrators can also upload the same ZIP from **CMS Studio → Themes & plugins**. The installer checks archive paths, size, expanded size, file count, manifest integrity, and schema before registration.
 
